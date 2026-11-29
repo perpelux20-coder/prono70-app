@@ -1,83 +1,38 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "matches": [
     {
-      "id": "2026-11-28|FC Arouca|Rio Ave FC",
-      "date": "2026-11-28",
-      "time": "15:30",
-      "league": "Portugal - Primeira Liga",
-      "round": "Matchday 12",
-      "home": "FC Arouca",
-      "away": "Rio Ave FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Arouca.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/Rio%20Ave%20FC.png",
+      "id": "2026-11-29|Frosinone Calcio|Parma Calcio 1913",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "Frosinone Calcio",
+      "away": "Parma Calcio 1913",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Frosinone%20Calcio.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Parma%20Calcio%201913.png",
       "prediction": {
-        "elo_home": 1511.8,
-        "elo_away": 1462.8,
-        "prob_home": 52.2,
-        "prob_draw": 21.5,
-        "prob_away": 26.3,
+        "elo_home": 1604.9,
+        "elo_away": 1481.1,
+        "prob_home": 61.8,
+        "prob_draw": 18.0,
+        "prob_away": 20.2,
         "pick_code": "1",
-        "pick_label": "Victoire FC Arouca",
-        "confidence": 52.2,
+        "pick_label": "Victoire Frosinone Calcio",
+        "confidence": 61.8,
         "form_home": {
-          "points": 7,
+          "points": 10,
           "played": 5,
           "avg_gf": 1.8,
-          "avg_ga": 1.4,
-          "form_str": "WLWLD"
+          "avg_ga": 0.8,
+          "form_str": "LWWDW"
         },
         "form_away": {
           "points": 4,
           "played": 5,
-          "avg_gf": 1.0,
-          "avg_ga": 2.4,
-          "form_str": "WLLDL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.3,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Leeds United FC|Coventry City FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Leeds United FC",
-      "away": "Coventry City FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Leeds%20United.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Coventry%20City.png",
-      "prediction": {
-        "elo_home": 1521.4,
-        "elo_away": 1473.1,
-        "prob_home": 52.1,
-        "prob_draw": 21.6,
-        "prob_away": 26.4,
-        "pick_code": "1",
-        "pick_label": "Victoire Leeds United FC",
-        "confidence": 52.1,
-        "form_home": {
-          "points": 8,
-          "played": 4,
-          "avg_gf": 1.75,
-          "avg_ga": 0.75,
-          "form_str": "WDDW"
-        },
-        "form_away": {
-          "points": 3,
-          "played": 5,
-          "avg_gf": 0.2,
-          "avg_ga": 2.0,
-          "form_str": "LLLLW"
+          "avg_gf": 0.8,
+          "avg_ga": 1.4,
+          "form_str": "LLDLW"
         },
         "head_to_head": {
           "played": 0,
@@ -87,42 +42,42 @@
         },
         "over_under_pick": "Moins de 2.5 buts",
         "btts_pick": "Non",
-        "avg_goals_expected": 2.35,
+        "avg_goals_expected": 2.4,
         "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|1. FSV Mainz 05|1. FC Union Berlin",
-      "date": "2026-11-28",
-      "time": "15:30",
-      "league": "Allemagne - Bundesliga",
-      "round": "Matchday 11",
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC Union Berlin",
-      "home_logo": null,
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/1.FC%20Union%20Berlin.png",
+      "id": "2026-11-29|Venezia FC|Bologna FC 1909",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "Venezia FC",
+      "away": "Bologna FC 1909",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Venezia%20FC.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Bologna%20FC%201909.png",
       "prediction": {
-        "elo_home": 1511.4,
-        "elo_away": 1469.8,
-        "prob_home": 51.1,
-        "prob_draw": 22.0,
-        "prob_away": 26.9,
+        "elo_home": 1554.1,
+        "elo_away": 1466.9,
+        "prob_home": 57.8,
+        "prob_draw": 18.8,
+        "prob_away": 23.4,
         "pick_code": "1",
-        "pick_label": "Victoire 1. FSV Mainz 05",
-        "confidence": 51.1,
+        "pick_label": "Victoire Venezia FC",
+        "confidence": 57.8,
         "form_home": {
-          "points": 6,
-          "played": 3,
-          "avg_gf": 3.33,
-          "avg_ga": 2.0,
-          "form_str": "WLW"
+          "points": 0,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 2.6,
+          "form_str": "LLLLL"
         },
         "form_away": {
-          "points": 1,
-          "played": 4,
-          "avg_gf": 1.0,
-          "avg_ga": 4.25,
-          "form_str": "DLLL"
+          "points": 2,
+          "played": 5,
+          "avg_gf": 0.6,
+          "avg_ga": 1.2,
+          "form_str": "LLDLD"
         },
         "head_to_head": {
           "played": 0,
@@ -130,44 +85,44 @@
           "draws": 0,
           "away_wins": 0
         },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 5.29,
-        "data_quality": "limitée"
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.6,
+        "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|SBV Excelsior|Telstar 1963",
-      "date": "2026-11-28",
-      "time": "16:30",
-      "league": "Pays-Bas - Eredivisie",
-      "round": "Matchday 14",
-      "home": "SBV Excelsior",
-      "away": "Telstar 1963",
-      "home_logo": null,
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/SC%20Telstar.png",
+      "id": "2026-11-29|FC Internazionale Milano|Genoa CFC",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "FC Internazionale Milano",
+      "away": "Genoa CFC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/AC%20Milan.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Genoa%20CFC.png",
       "prediction": {
-        "elo_home": 1510.2,
-        "elo_away": 1468.7,
-        "prob_home": 51.1,
-        "prob_draw": 22.0,
-        "prob_away": 26.9,
+        "elo_home": 1543.5,
+        "elo_away": 1460.0,
+        "prob_home": 57.3,
+        "prob_draw": 19.0,
+        "prob_away": 23.7,
         "pick_code": "1",
-        "pick_label": "Victoire SBV Excelsior",
-        "confidence": 51.1,
+        "pick_label": "Victoire FC Internazionale Milano",
+        "confidence": 57.3,
         "form_home": {
-          "points": 8,
+          "points": 13,
           "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 1.4,
-          "form_str": "WWDLD"
+          "avg_gf": 3.0,
+          "avg_ga": 1.6,
+          "form_str": "WWWWD"
         },
         "form_away": {
           "points": 1,
           "played": 5,
           "avg_gf": 0.6,
-          "avg_ga": 2.2,
-          "form_str": "LLDLL"
+          "avg_ga": 2.0,
+          "form_str": "LLLDL"
         },
         "head_to_head": {
           "played": 0,
@@ -177,762 +132,42 @@
         },
         "over_under_pick": "Plus de 2.5 buts",
         "btts_pick": "Non",
-        "avg_goals_expected": 3.1,
+        "avg_goals_expected": 3.6,
         "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|Millwall FC|Burnley FC",
-      "date": "2026-11-28",
-      "time": "15:00",
+      "id": "2026-11-29|Swansea City AFC|Cardiff City FC",
+      "date": "2026-11-29",
+      "time": "12:00",
       "league": "Angleterre - Championship",
       "round": "Matchday 18",
-      "home": "Millwall FC",
-      "away": "Burnley FC",
+      "home": "Swansea City AFC",
+      "away": "Cardiff City FC",
       "home_logo": null,
       "away_logo": null,
       "prediction": {
-        "elo_home": 1498.5,
-        "elo_away": 1460.5,
-        "prob_home": 50.6,
-        "prob_draw": 22.3,
-        "prob_away": 27.1,
+        "elo_home": 1544.4,
+        "elo_away": 1479.8,
+        "prob_home": 54.5,
+        "prob_draw": 20.4,
+        "prob_away": 25.1,
         "pick_code": "1",
-        "pick_label": "Victoire Millwall FC",
-        "confidence": 50.6,
-        "form_home": {
-          "points": 5,
-          "played": 5,
-          "avg_gf": 1.8,
-          "avg_ga": 2.0,
-          "form_str": "LWLDD"
-        },
-        "form_away": {
-          "points": 3,
-          "played": 5,
-          "avg_gf": 1.0,
-          "avg_ga": 1.6,
-          "form_str": "DLDLD"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.2,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|PSV|Go Ahead Eagles",
-      "date": "2026-11-28",
-      "time": "18:45",
-      "league": "Pays-Bas - Eredivisie",
-      "round": "Matchday 14",
-      "home": "PSV",
-      "away": "Go Ahead Eagles",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/PSV%20Eindhoven.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/Go%20Ahead%20Eagles.png",
-      "prediction": {
-        "elo_home": 1543.0,
-        "elo_away": 1510.5,
-        "prob_home": 49.8,
-        "prob_draw": 22.7,
-        "prob_away": 27.6,
-        "pick_code": "1",
-        "pick_label": "Victoire PSV",
-        "confidence": 49.8,
+        "pick_label": "Victoire Swansea City AFC",
+        "confidence": 54.5,
         "form_home": {
           "points": 12,
           "played": 5,
-          "avg_gf": 4.0,
-          "avg_ga": 1.4,
-          "form_str": "WWWWL"
-        },
-        "form_away": {
-          "points": 6,
-          "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 2.2,
-          "form_str": "WLDDD"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 4.8,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Queens Park Rangers FC|Sheffield United FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Queens Park Rangers FC",
-      "away": "Sheffield United FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Rangers%20FC.png",
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1518.5,
-        "elo_away": 1487.9,
-        "prob_home": 49.5,
-        "prob_draw": 22.8,
-        "prob_away": 27.7,
-        "pick_code": "1",
-        "pick_label": "Victoire Queens Park Rangers FC",
-        "confidence": 49.5,
-        "form_home": {
-          "points": 8,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 1.2,
-          "form_str": "WWLDD"
-        },
-        "form_away": {
-          "points": 6,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 1.8,
-          "form_str": "WLWLL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 2.9,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Paris Saint-Germain FC|FC Lorient",
-      "date": "2026-11-28",
-      "time": "20:45",
-      "league": "France - Ligue 1",
-      "round": "Matchday 12",
-      "home": "Paris Saint-Germain FC",
-      "away": "FC Lorient",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/Paris%20Saint-Germain.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/FC%20Lorient.png",
-      "prediction": {
-        "elo_home": 1518.2,
-        "elo_away": 1489.0,
-        "prob_home": 49.3,
-        "prob_draw": 22.9,
-        "prob_away": 27.8,
-        "pick_code": "1",
-        "pick_label": "Victoire Paris Saint-Germain FC",
-        "confidence": 49.3,
-        "form_home": {
-          "points": 8,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 1.4,
-          "form_str": "DDLWW"
-        },
-        "form_away": {
-          "points": 4,
-          "played": 4,
-          "avg_gf": 1.25,
-          "avg_ga": 1.5,
-          "form_str": "LWDL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 2.88,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Académico de Viseu FC|FC Alverca",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "league": "Portugal - Primeira Liga",
-      "round": "Matchday 12",
-      "home": "Académico de Viseu FC",
-      "away": "FC Alverca",
-      "home_logo": null,
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Alverca.png",
-      "prediction": {
-        "elo_home": 1516.4,
-        "elo_away": 1489.9,
-        "prob_home": 48.9,
-        "prob_draw": 23.1,
-        "prob_away": 28.0,
-        "pick_code": "1",
-        "pick_label": "Victoire Académico de Viseu FC",
-        "confidence": 48.9,
-        "form_home": {
-          "points": 10,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 1.2,
-          "form_str": "DLWWW"
-        },
-        "form_away": {
-          "points": 7,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 1.4,
-          "form_str": "LDLWW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 2.7,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Birmingham City FC|Bolton Wanderers FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Birmingham City FC",
-      "away": "Bolton Wanderers FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1507.8,
-        "elo_away": 1488.4,
-        "prob_home": 47.8,
-        "prob_draw": 23.6,
-        "prob_away": 28.6,
-        "pick_code": "1",
-        "pick_label": "Victoire Birmingham City FC",
-        "confidence": 47.8,
-        "form_home": {
-          "points": 6,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 1.6,
-          "form_str": "DDLWD"
-        },
-        "form_away": {
-          "points": 6,
-          "played": 5,
-          "avg_gf": 1.8,
-          "avg_ga": 2.6,
-          "form_str": "LLLWW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.8,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Sunderland AFC|Tottenham Hotspur FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Sunderland AFC",
-      "away": "Tottenham Hotspur FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png",
-      "prediction": {
-        "elo_home": 1482.8,
-        "elo_away": 1464.6,
-        "prob_home": 47.6,
-        "prob_draw": 23.7,
-        "prob_away": 28.7,
-        "pick_code": "1",
-        "pick_label": "Victoire Sunderland AFC",
-        "confidence": 47.6,
-        "form_home": {
-          "points": 4,
-          "played": 5,
-          "avg_gf": 1.2,
-          "avg_ga": 2.0,
-          "form_str": "LWDLL"
-        },
-        "form_away": {
-          "points": 0,
-          "played": 3,
-          "avg_gf": 0.67,
-          "avg_ga": 2.67,
-          "form_str": "LLL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Non",
-        "avg_goals_expected": 3.27,
-        "data_quality": "limitée"
-      }
-    },
-    {
-      "id": "2026-11-28|West Ham United FC|Stoke City FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "West Ham United FC",
-      "away": "Stoke City FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1531.6,
-        "elo_away": 1513.9,
-        "prob_home": 47.6,
-        "prob_draw": 23.7,
-        "prob_away": 28.7,
-        "pick_code": "1",
-        "pick_label": "Victoire West Ham United FC",
-        "confidence": 47.6,
-        "form_home": {
-          "points": 13,
-          "played": 5,
-          "avg_gf": 3.6,
-          "avg_ga": 1.2,
-          "form_str": "WWWWD"
-        },
-        "form_away": {
-          "points": 13,
-          "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 0.6,
-          "form_str": "WWDWW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.7,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Wrexham AFC|Portsmouth FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Wrexham AFC",
-      "away": "Portsmouth FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1499.7,
-        "elo_away": 1484.3,
-        "prob_home": 47.2,
-        "prob_draw": 23.9,
-        "prob_away": 28.9,
-        "pick_code": "1",
-        "pick_label": "Victoire Wrexham AFC",
-        "confidence": 47.2,
-        "form_home": {
-          "points": 7,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 2.0,
-          "form_str": "LWDLW"
-        },
-        "form_away": {
-          "points": 7,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 1.4,
-          "form_str": "WLLWD"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.2,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Angers SCO|Racing Club de Lens",
-      "date": "2026-11-28",
-      "time": "17:15",
-      "league": "France - Ligue 1",
-      "round": "Matchday 12",
-      "home": "Angers SCO",
-      "away": "Racing Club de Lens",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/Angers%20SCO.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/RC%20Lens.png",
-      "prediction": {
-        "elo_home": 1496.1,
-        "elo_away": 1481.4,
-        "prob_home": 47.1,
-        "prob_draw": 23.9,
-        "prob_away": 28.9,
-        "pick_code": "1",
-        "pick_label": "Victoire Angers SCO",
-        "confidence": 47.1,
-        "form_home": {
-          "points": 6,
-          "played": 4,
-          "avg_gf": 1.5,
-          "avg_ga": 1.25,
-          "form_str": "LWLW"
-        },
-        "form_away": {
-          "points": 4,
-          "played": 5,
-          "avg_gf": 1.8,
-          "avg_ga": 1.8,
-          "form_str": "WLLDL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.17,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Ipswich Town FC|Aston Villa FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Ipswich Town FC",
-      "away": "Aston Villa FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Ipswich%20Town.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Aston%20Villa.png",
-      "prediction": {
-        "elo_home": 1491.1,
-        "elo_away": 1479.3,
-        "prob_home": 46.7,
-        "prob_draw": 24.2,
-        "prob_away": 29.2,
-        "pick_code": "1",
-        "pick_label": "Victoire Ipswich Town FC",
-        "confidence": 46.7,
-        "form_home": {
-          "points": 6,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 2.2,
-          "form_str": "WLLWL"
-        },
-        "form_away": {
-          "points": 3,
-          "played": 4,
-          "avg_gf": 1.0,
-          "avg_ga": 2.25,
-          "form_str": "LLLW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.42,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Brighton & Hove Albion FC|Newcastle United FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Newcastle United FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Newcastle%20United.png",
-      "prediction": {
-        "elo_home": 1520.4,
-        "elo_away": 1508.9,
-        "prob_home": 46.7,
-        "prob_draw": 24.2,
-        "prob_away": 29.2,
-        "pick_code": "1",
-        "pick_label": "Victoire Brighton & Hove Albion FC",
-        "confidence": 46.7,
-        "form_home": {
-          "points": 10,
-          "played": 5,
-          "avg_gf": 3.2,
+          "avg_gf": 2.2,
           "avg_ga": 1.0,
-          "form_str": "WLDWW"
+          "form_str": "WWLWW"
         },
         "form_away": {
-          "points": 8,
-          "played": 5,
-          "avg_gf": 1.8,
-          "avg_ga": 1.8,
-          "form_str": "DWDLW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.9,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|West Bromwich Albion FC|Bristol City FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "West Bromwich Albion FC",
-      "away": "Bristol City FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1519.5,
-        "elo_away": 1509.1,
-        "prob_home": 46.5,
-        "prob_draw": 24.3,
-        "prob_away": 29.3,
-        "pick_code": "1",
-        "pick_label": "Victoire West Bromwich Albion FC",
-        "confidence": 46.5,
-        "form_home": {
-          "points": 8,
-          "played": 5,
-          "avg_gf": 0.8,
-          "avg_ga": 0.6,
-          "form_str": "DWWDL"
-        },
-        "form_away": {
-          "points": 9,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 1.4,
-          "form_str": "WWLLW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Moins de 2.5 buts",
-        "btts_pick": "Non",
-        "avg_goals_expected": 2.1,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|OGC Nice|ES Troyes AC",
-      "date": "2026-11-28",
-      "time": "20:45",
-      "league": "France - Ligue 1",
-      "round": "Matchday 12",
-      "home": "OGC Nice",
-      "away": "ES Troyes AC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/OGC%20Nice.png",
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1490.5,
-        "elo_away": 1482.6,
-        "prob_home": 46.1,
-        "prob_draw": 24.4,
-        "prob_away": 29.4,
-        "pick_code": "1",
-        "pick_label": "Victoire OGC Nice",
-        "confidence": 46.1,
-        "form_home": {
           "points": 4,
-          "played": 4,
-          "avg_gf": 0.75,
-          "avg_ga": 1.5,
-          "form_str": "LDLW"
-        },
-        "form_away": {
-          "points": 3,
-          "played": 4,
+          "played": 5,
           "avg_gf": 1.0,
-          "avg_ga": 2.75,
-          "form_str": "WLLL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Non",
-        "avg_goals_expected": 3.0,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|SC Cambuur-Leeuwarden|Sparta Rotterdam",
-      "date": "2026-11-28",
-      "time": "21:00",
-      "league": "Pays-Bas - Eredivisie",
-      "round": "Matchday 14",
-      "home": "SC Cambuur-Leeuwarden",
-      "away": "Sparta Rotterdam",
-      "home_logo": null,
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/Sparta%20Rotterdam.png",
-      "prediction": {
-        "elo_home": 1469.2,
-        "elo_away": 1466.6,
-        "prob_home": 45.3,
-        "prob_draw": 24.8,
-        "prob_away": 29.9,
-        "pick_code": "1",
-        "pick_label": "Victoire SC Cambuur-Leeuwarden",
-        "confidence": 45.3,
-        "form_home": {
-          "points": 5,
-          "played": 5,
-          "avg_gf": 1.8,
-          "avg_ga": 2.4,
-          "form_str": "LLDWD"
-        },
-        "form_away": {
-          "points": 2,
-          "played": 5,
-          "avg_gf": 1.4,
-          "avg_ga": 3.0,
-          "form_str": "DLDLL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 4.3,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Le Mans FC|Lille OSC",
-      "date": "2026-11-28",
-      "time": "20:45",
-      "league": "France - Ligue 1",
-      "round": "Matchday 12",
-      "home": "Le Mans FC",
-      "away": "Lille OSC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/Le%20Mans%20FC.png",
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1516.4,
-        "elo_away": 1520.9,
-        "prob_home": 44.3,
-        "prob_draw": 25.3,
-        "prob_away": 30.4,
-        "pick_code": "1",
-        "pick_label": "Victoire Le Mans FC",
-        "confidence": 44.3,
-        "form_home": {
-          "points": 6,
-          "played": 5,
-          "avg_gf": 1.8,
-          "avg_ga": 1.8,
-          "form_str": "DLDDW"
-        },
-        "form_away": {
-          "points": 10,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 0.8,
-          "form_str": "WDWWL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.0,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|SC Paderborn 07|FC Schalke 04",
-      "date": "2026-11-28",
-      "time": "15:30",
-      "league": "Allemagne - Bundesliga",
-      "round": "Matchday 11",
-      "home": "SC Paderborn 07",
-      "away": "FC Schalke 04",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/SC%20Paderborn%2007.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/FC%20Schalke%2004.png",
-      "prediction": {
-        "elo_home": 1545.8,
-        "elo_away": 1551.9,
-        "prob_home": 44.1,
-        "prob_draw": 25.4,
-        "prob_away": 30.5,
-        "pick_code": "1",
-        "pick_label": "Victoire SC Paderborn 07",
-        "confidence": 44.1,
-        "form_home": {
-          "points": 9,
-          "played": 5,
-          "avg_gf": 1.4,
           "avg_ga": 1.4,
-          "form_str": "WWLLW"
-        },
-        "form_away": {
-          "points": 9,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 1.2,
-          "form_str": "WWLLW"
+          "form_str": "LLDLW"
         },
         "head_to_head": {
           "played": 0,
@@ -947,127 +182,37 @@
       }
     },
     {
-      "id": "2026-11-28|Everton FC|Liverpool FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Everton FC",
-      "away": "Liverpool FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Everton%20FC.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Liverpool%20FC.png",
+      "id": "2026-11-29|Real Betis Balompié|Rayo Vallecano de Madrid",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Real Betis Balompié",
+      "away": "Rayo Vallecano de Madrid",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Real%20Betis%20Balompi%C3%A9.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Rayo%20Vallecano.png",
       "prediction": {
-        "elo_home": 1516.5,
-        "elo_away": 1525.2,
-        "prob_home": 43.7,
-        "prob_draw": 25.6,
-        "prob_away": 30.7,
+        "elo_home": 1542.0,
+        "elo_away": 1494.4,
+        "prob_home": 52.0,
+        "prob_draw": 21.6,
+        "prob_away": 26.4,
         "pick_code": "1",
-        "pick_label": "Victoire Everton FC",
-        "confidence": 43.7,
+        "pick_label": "Victoire Real Betis Balompié",
+        "confidence": 52.0,
         "form_home": {
-          "points": 8,
-          "played": 4,
-          "avg_gf": 1.5,
-          "avg_ga": 0.75,
-          "form_str": "WDDW"
-        },
-        "form_away": {
-          "points": 8,
-          "played": 4,
-          "avg_gf": 1.75,
-          "avg_ga": 1.0,
-          "form_str": "DDWW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Moins de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 2.5,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Fulham FC|AFC Bournemouth",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Fulham FC",
-      "away": "AFC Bournemouth",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Fulham%20FC.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png",
-      "prediction": {
-        "elo_home": 1463.6,
-        "elo_away": 1478.2,
-        "prob_home": 42.8,
-        "prob_draw": 26.0,
-        "prob_away": 31.1,
-        "pick_code": "1",
-        "pick_label": "Victoire Fulham FC",
-        "confidence": 42.8,
-        "form_home": {
-          "points": 1,
-          "played": 4,
-          "avg_gf": 1.25,
-          "avg_ga": 2.0,
-          "form_str": "LLLD"
-        },
-        "form_away": {
-          "points": 3,
+          "points": 10,
           "played": 5,
-          "avg_gf": 1.2,
-          "avg_ga": 1.6,
-          "form_str": "LDDDL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.03,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Nottingham Forest FC|Chelsea FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Nottingham Forest FC",
-      "away": "Chelsea FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Chelsea%20FC.png",
-      "prediction": {
-        "elo_home": 1487.8,
-        "elo_away": 1502.3,
-        "prob_home": 42.8,
-        "prob_draw": 26.0,
-        "prob_away": 31.1,
-        "pick_code": "1",
-        "pick_label": "Victoire Nottingham Forest FC",
-        "confidence": 42.8,
-        "form_home": {
-          "points": 4,
-          "played": 4,
-          "avg_gf": 1.0,
-          "avg_ga": 1.25,
-          "form_str": "LDWL"
+          "avg_gf": 1.4,
+          "avg_ga": 1.4,
+          "form_str": "LWWWD"
         },
         "form_away": {
           "points": 7,
           "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 2.4,
-          "form_str": "WWLDL"
+          "avg_gf": 1.8,
+          "avg_ga": 2.6,
+          "form_str": "LWLWD"
         },
         "head_to_head": {
           "played": 0,
@@ -1077,87 +222,42 @@
         },
         "over_under_pick": "Plus de 2.5 buts",
         "btts_pick": "Oui",
-        "avg_goals_expected": 3.33,
+        "avg_goals_expected": 3.6,
         "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|Arsenal FC|Manchester City FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
+      "id": "2026-11-29|Gil Vicente FC|GD Estoril Praia",
+      "date": "2026-11-29",
+      "time": "18:00",
+      "league": "Portugal - Primeira Liga",
       "round": "Matchday 12",
-      "home": "Arsenal FC",
-      "away": "Manchester City FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Arsenal%20FC.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Manchester%20City.png",
+      "home": "Gil Vicente FC",
+      "away": "GD Estoril Praia",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/Gil%20Vicente%20FC.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/GD%20Estoril%20Praia.png",
       "prediction": {
-        "elo_home": 1532.8,
-        "elo_away": 1548.7,
-        "prob_home": 42.6,
-        "prob_draw": 26.1,
-        "prob_away": 31.2,
+        "elo_home": 1492.4,
+        "elo_away": 1446.8,
+        "prob_home": 51.7,
+        "prob_draw": 21.7,
+        "prob_away": 26.6,
         "pick_code": "1",
-        "pick_label": "Victoire Arsenal FC",
-        "confidence": 42.6,
+        "pick_label": "Victoire Gil Vicente FC",
+        "confidence": 51.7,
         "form_home": {
-          "points": 12,
+          "points": 7,
           "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 0.8,
-          "form_str": "WWWWL"
-        },
-        "form_away": {
-          "points": 15,
-          "played": 5,
-          "avg_gf": 2.6,
+          "avg_gf": 1.0,
           "avg_ga": 1.0,
-          "form_str": "WWWWW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.0,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Derby County FC|Watford FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Derby County FC",
-      "away": "Watford FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1459.9,
-        "elo_away": 1477.5,
-        "prob_home": 42.4,
-        "prob_draw": 26.3,
-        "prob_away": 31.4,
-        "pick_code": "1",
-        "pick_label": "Victoire Derby County FC",
-        "confidence": 42.4,
-        "form_home": {
-          "points": 4,
-          "played": 5,
-          "avg_gf": 0.8,
-          "avg_ga": 1.4,
-          "form_str": "WLLLD"
+          "form_str": "WWLLD"
         },
         "form_away": {
-          "points": 3,
+          "points": 0,
           "played": 5,
-          "avg_gf": 0.6,
-          "avg_ga": 1.4,
-          "form_str": "LLWLL"
+          "avg_gf": 0.4,
+          "avg_ga": 1.8,
+          "form_str": "LLLLL"
         },
         "head_to_head": {
           "played": 0,
@@ -1172,172 +272,37 @@
       }
     },
     {
-      "id": "2026-11-28|VfB Stuttgart|Eintracht Frankfurt",
-      "date": "2026-11-28",
-      "time": "18:30",
+      "id": "2026-11-29|SC Freiburg|RB Leipzig",
+      "date": "2026-11-29",
+      "time": "15:30",
       "league": "Allemagne - Bundesliga",
       "round": "Matchday 11",
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/VfB%20Stuttgart.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/Eintracht%20Frankfurt.png",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/SC%20Freiburg.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/RB%20Leipzig.png",
       "prediction": {
-        "elo_home": 1479.1,
-        "elo_away": 1501.8,
-        "prob_home": 41.7,
-        "prob_draw": 26.6,
-        "prob_away": 31.7,
+        "elo_home": 1532.4,
+        "elo_away": 1498.7,
+        "prob_home": 49.9,
+        "prob_draw": 22.6,
+        "prob_away": 27.5,
         "pick_code": "1",
-        "pick_label": "Victoire VfB Stuttgart",
-        "confidence": 41.7,
+        "pick_label": "Victoire SC Freiburg",
+        "confidence": 49.9,
         "form_home": {
-          "points": 3,
+          "points": 10,
           "played": 4,
-          "avg_gf": 1.5,
-          "avg_ga": 2.25,
-          "form_str": "LWLL"
-        },
-        "form_away": {
-          "points": 5,
-          "played": 4,
-          "avg_gf": 2.25,
-          "avg_ga": 2.5,
-          "form_str": "DLWD"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 4.25,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Blackburn Rovers FC|Charlton Athletic FC",
-      "date": "2026-11-28",
-      "time": "12:30",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Blackburn Rovers FC",
-      "away": "Charlton Athletic FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1487.1,
-        "elo_away": 1510.2,
-        "prob_home": 41.6,
-        "prob_draw": 26.6,
-        "prob_away": 31.8,
-        "pick_code": "1",
-        "pick_label": "Victoire Blackburn Rovers FC",
-        "confidence": 41.6,
-        "form_home": {
-          "points": 4,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 1.8,
-          "form_str": "LLLWD"
-        },
-        "form_away": {
-          "points": 7,
-          "played": 5,
-          "avg_gf": 1.0,
-          "avg_ga": 1.8,
-          "form_str": "WWDLL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.1,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Manchester United FC|Brentford FC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Manchester United FC",
-      "away": "Brentford FC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Manchester%20United.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Brentford%20FC.png",
-      "prediction": {
-        "elo_home": 1492.0,
-        "elo_away": 1519.1,
-        "prob_home": 41.0,
-        "prob_draw": 26.9,
-        "prob_away": 32.0,
-        "pick_code": "1",
-        "pick_label": "Victoire Manchester United FC",
-        "confidence": 41.0,
-        "form_home": {
-          "points": 5,
-          "played": 5,
-          "avg_gf": 1.6,
-          "avg_ga": 1.6,
-          "form_str": "LWDLD"
-        },
-        "form_away": {
-          "points": 9,
-          "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 0.8,
-          "form_str": "WDDDW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.0,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Preston North End FC|Norwich City FC",
-      "date": "2026-11-28",
-      "time": "12:30",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Preston North End FC",
-      "away": "Norwich City FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1452.3,
-        "elo_away": 1480.0,
-        "prob_home": 40.9,
-        "prob_draw": 27.0,
-        "prob_away": 32.1,
-        "pick_code": "1",
-        "pick_label": "Victoire Preston North End FC",
-        "confidence": 40.9,
-        "form_home": {
-          "points": 4,
-          "played": 5,
-          "avg_gf": 1.2,
-          "avg_ga": 1.8,
-          "form_str": "LWLLD"
+          "avg_gf": 3.0,
+          "avg_ga": 0.75,
+          "form_str": "WWWD"
         },
         "form_away": {
           "points": 6,
-          "played": 5,
-          "avg_gf": 2.2,
-          "avg_ga": 2.2,
-          "form_str": "LWWLL"
+          "played": 4,
+          "avg_gf": 2.25,
+          "avg_ga": 1.25,
+          "form_str": "WLWL"
         },
         "head_to_head": {
           "played": 0,
@@ -1347,177 +312,132 @@
         },
         "over_under_pick": "Plus de 2.5 buts",
         "btts_pick": "Oui",
-        "avg_goals_expected": 3.7,
+        "avg_goals_expected": 3.62,
         "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|Lincoln City FC|Wolverhampton Wanderers FC",
-      "date": "2026-11-28",
-      "time": "12:30",
-      "league": "Angleterre - Championship",
-      "round": "Matchday 18",
-      "home": "Lincoln City FC",
-      "away": "Wolverhampton Wanderers FC",
-      "home_logo": null,
-      "away_logo": null,
-      "prediction": {
-        "elo_home": 1503.5,
-        "elo_away": 1533.3,
-        "prob_home": 40.6,
-        "prob_draw": 27.1,
-        "prob_away": 32.2,
-        "pick_code": "1",
-        "pick_label": "Victoire Lincoln City FC",
-        "confidence": 40.6,
-        "form_home": {
-          "points": 10,
-          "played": 5,
-          "avg_gf": 1.0,
-          "avg_ga": 0.6,
-          "form_str": "WDWWL"
-        },
-        "form_away": {
-          "points": 10,
-          "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 1.4,
-          "form_str": "WLDWW"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Moins de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 2.5,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Crystal Palace FC|Hull City AFC",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "league": "Angleterre - Premier League",
-      "round": "Matchday 12",
-      "home": "Crystal Palace FC",
-      "away": "Hull City AFC",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Crystal%20Palace.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Hull%20City.png",
-      "prediction": {
-        "elo_home": 1478.4,
-        "elo_away": 1513.8,
-        "prob_home": 39.8,
-        "prob_draw": 27.5,
-        "prob_away": 32.6,
-        "pick_code": "1",
-        "pick_label": "Victoire Crystal Palace FC",
-        "confidence": 39.8,
-        "form_home": {
-          "points": 3,
-          "played": 4,
-          "avg_gf": 1.5,
-          "avg_ga": 2.75,
-          "form_str": "LLWL"
-        },
-        "form_away": {
-          "points": 7,
-          "played": 4,
-          "avg_gf": 1.5,
-          "avg_ga": 1.0,
-          "form_str": "WWDL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.38,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Le Havre AC|RC Strasbourg Alsace",
-      "date": "2026-11-28",
-      "time": "20:45",
-      "league": "France - Ligue 1",
-      "round": "Matchday 12",
-      "home": "Le Havre AC",
-      "away": "RC Strasbourg Alsace",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/Le%20Havre%20AC.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/RC%20Strasbourg%20Alsace.png",
-      "prediction": {
-        "elo_home": 1468.2,
-        "elo_away": 1504.0,
-        "prob_home": 39.8,
-        "prob_draw": 27.6,
-        "prob_away": 32.7,
-        "pick_code": "1",
-        "pick_label": "Victoire Le Havre AC",
-        "confidence": 39.8,
-        "form_home": {
-          "points": 1,
-          "played": 4,
-          "avg_gf": 1.0,
-          "avg_ga": 1.75,
-          "form_str": "LDLL"
-        },
-        "form_away": {
-          "points": 7,
-          "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 2.0,
-          "form_str": "LWWDL"
-        },
-        "head_to_head": {
-          "played": 0,
-          "home_wins": 0,
-          "draws": 0,
-          "away_wins": 0
-        },
-        "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Oui",
-        "avg_goals_expected": 3.38,
-        "data_quality": "solide"
-      }
-    },
-    {
-      "id": "2026-11-28|Vitória Guimarães|CF Estrela da Amadora",
-      "date": "2026-11-28",
+      "id": "2026-11-29|FC Porto|Sporting Clube de Portugal",
+      "date": "2026-11-29",
       "time": "20:30",
       "league": "Portugal - Primeira Liga",
       "round": "Matchday 12",
-      "home": "Vitória Guimarães",
-      "away": "CF Estrela da Amadora",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/Vit%C3%B3ria%20Guimar%C3%A3es%20SC.png",
+      "home": "FC Porto",
+      "away": "Sporting Clube de Portugal",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Porto.png",
       "away_logo": null,
       "prediction": {
-        "elo_home": 1469.9,
-        "elo_away": 1506.1,
-        "prob_home": 39.7,
-        "prob_draw": 27.6,
-        "prob_away": 32.7,
+        "elo_home": 1568.7,
+        "elo_away": 1536.0,
+        "prob_home": 49.8,
+        "prob_draw": 22.7,
+        "prob_away": 27.6,
         "pick_code": "1",
-        "pick_label": "Victoire Vitória Guimarães",
-        "confidence": 39.7,
+        "pick_label": "Victoire FC Porto",
+        "confidence": 49.8,
         "form_home": {
-          "points": 4,
+          "points": 15,
           "played": 5,
-          "avg_gf": 1.0,
-          "avg_ga": 1.4,
-          "form_str": "LWLLD"
+          "avg_gf": 2.8,
+          "avg_ga": 0.6,
+          "form_str": "WWWWW"
         },
         "form_away": {
-          "points": 8,
+          "points": 11,
           "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 2.0,
-          "form_str": "WDWDL"
+          "avg_gf": 2.4,
+          "avg_ga": 0.8,
+          "form_str": "WWWDD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.3,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Borussia Dortmund|Bayer 04 Leverkusen",
+      "date": "2026-11-29",
+      "time": "19:30",
+      "league": "Allemagne - Bundesliga",
+      "round": "Matchday 11",
+      "home": "Borussia Dortmund",
+      "away": "Bayer 04 Leverkusen",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/Borussia%20Dortmund.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/Bayer%2004%20Leverkusen.png",
+      "prediction": {
+        "elo_home": 1543.0,
+        "elo_away": 1513.2,
+        "prob_home": 49.4,
+        "prob_draw": 22.9,
+        "prob_away": 27.8,
+        "pick_code": "1",
+        "pick_label": "Victoire Borussia Dortmund",
+        "confidence": 49.4,
+        "form_home": {
+          "points": 12,
+          "played": 4,
+          "avg_gf": 2.25,
+          "avg_ga": 0.5,
+          "form_str": "WWWW"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 4,
+          "avg_gf": 2.5,
+          "avg_ga": 1.25,
+          "form_str": "LWDW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.25,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Real Madrid CF|Deportivo Alavés",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Real Madrid CF",
+      "away": "Deportivo Alavés",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Real%20Madrid.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Deportivo%20Alav%C3%A9s.png",
+      "prediction": {
+        "elo_home": 1529.9,
+        "elo_away": 1503.0,
+        "prob_home": 48.9,
+        "prob_draw": 23.1,
+        "prob_away": 28.0,
+        "pick_code": "1",
+        "pick_label": "Victoire Real Madrid CF",
+        "confidence": 48.9,
+        "form_home": {
+          "points": 9,
+          "played": 5,
+          "avg_gf": 2.4,
+          "avg_ga": 1.2,
+          "form_str": "WLWWL"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.2,
+          "form_str": "DWWLL"
         },
         "head_to_head": {
           "played": 0,
@@ -1532,37 +452,397 @@
       }
     },
     {
-      "id": "2026-11-28|Moreirense FC|CD Santa Clara",
-      "date": "2026-11-28",
-      "time": "15:30",
-      "league": "Portugal - Primeira Liga",
+      "id": "2026-11-29|AJ Auxerre|Olympique de Marseille",
+      "date": "2026-11-29",
+      "time": "15:00",
+      "league": "France - Ligue 1",
       "round": "Matchday 12",
-      "home": "Moreirense FC",
-      "away": "CD Santa Clara",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/Moreirense%20FC.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Portugal%20-%20Liga%20Portugal/CD%20Santa%20Clara.png",
+      "home": "AJ Auxerre",
+      "away": "Olympique de Marseille",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/AJ%20Auxerre.png",
+      "away_logo": null,
       "prediction": {
-        "elo_home": 1493.2,
-        "elo_away": 1540.9,
-        "prob_home": 38.1,
-        "prob_draw": 28.4,
-        "prob_away": 33.5,
+        "elo_home": 1488.9,
+        "elo_away": 1467.0,
+        "prob_home": 48.2,
+        "prob_draw": 23.4,
+        "prob_away": 28.4,
         "pick_code": "1",
-        "pick_label": "Victoire Moreirense FC",
-        "confidence": 38.1,
+        "pick_label": "Victoire AJ Auxerre",
+        "confidence": 48.2,
+        "form_home": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 2.4,
+          "form_str": "LLLWW"
+        },
+        "form_away": {
+          "points": 3,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.6,
+          "form_str": "WLLLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.4,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Fortuna Sittard|SC Heerenveen",
+      "date": "2026-11-29",
+      "time": "14:30",
+      "league": "Pays-Bas - Eredivisie",
+      "round": "Matchday 14",
+      "home": "Fortuna Sittard",
+      "away": "SC Heerenveen",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/Fortuna%20Sittard.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/SC%20Heerenveen.png",
+      "prediction": {
+        "elo_home": 1521.5,
+        "elo_away": 1499.7,
+        "prob_home": 48.2,
+        "prob_draw": 23.4,
+        "prob_away": 28.4,
+        "pick_code": "1",
+        "pick_label": "Victoire Fortuna Sittard",
+        "confidence": 48.2,
+        "form_home": {
+          "points": 9,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 2.2,
+          "form_str": "LWWLW"
+        },
+        "form_away": {
+          "points": 5,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 1.8,
+          "form_str": "DLDLW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.8,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Feyenoord Rotterdam|AFC Ajax",
+      "date": "2026-11-29",
+      "time": "14:30",
+      "league": "Pays-Bas - Eredivisie",
+      "round": "Matchday 14",
+      "home": "Feyenoord Rotterdam",
+      "away": "AFC Ajax",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/Feyenoord%20Rotterdam.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/Ajax%20Amsterdam.png",
+      "prediction": {
+        "elo_home": 1551.0,
+        "elo_away": 1528.6,
+        "prob_home": 48.2,
+        "prob_draw": 23.4,
+        "prob_away": 28.4,
+        "pick_code": "1",
+        "pick_label": "Victoire Feyenoord Rotterdam",
+        "confidence": 48.2,
+        "form_home": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 4.4,
+          "avg_ga": 1.0,
+          "form_str": "WDWWW"
+        },
+        "form_away": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 3.4,
+          "avg_ga": 1.4,
+          "form_str": "WLWWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 5.1,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|US Lecce|Atalanta BC",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "US Lecce",
+      "away": "Atalanta BC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/US%20Lecce.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Atalanta%20BC.png",
+      "prediction": {
+        "elo_home": 1497.5,
+        "elo_away": 1486.8,
+        "prob_home": 46.5,
+        "prob_draw": 24.2,
+        "prob_away": 29.2,
+        "pick_code": "1",
+        "pick_label": "Victoire US Lecce",
+        "confidence": 46.5,
+        "form_home": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 2.0,
+          "form_str": "WLLWL"
+        },
+        "form_away": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 1.4,
+          "form_str": "WWLLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Como 1907|Juventus FC",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "Como 1907",
+      "away": "Juventus FC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Como%201907.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Juventus%20FC.png",
+      "prediction": {
+        "elo_home": 1528.2,
+        "elo_away": 1520.6,
+        "prob_home": 46.1,
+        "prob_draw": 24.5,
+        "prob_away": 29.5,
+        "pick_code": "1",
+        "pick_label": "Victoire Como 1907",
+        "confidence": 46.1,
+        "form_home": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 1.2,
+          "form_str": "DWWWL"
+        },
+        "form_away": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 0.8,
+          "form_str": "WWDLW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|US Sassuolo Calcio|SSC Napoli",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/US%20Sassuolo.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/SSC%20Napoli.png",
+      "prediction": {
+        "elo_home": 1503.6,
+        "elo_away": 1501.7,
+        "prob_home": 45.2,
+        "prob_draw": 24.9,
+        "prob_away": 29.9,
+        "pick_code": "1",
+        "pick_label": "Victoire US Sassuolo Calcio",
+        "confidence": 45.2,
         "form_home": {
           "points": 7,
           "played": 5,
-          "avg_gf": 1.2,
-          "avg_ga": 1.6,
-          "form_str": "WLLWD"
+          "avg_gf": 1.8,
+          "avg_ga": 1.8,
+          "form_str": "LWDWL"
         },
         "form_away": {
-          "points": 13,
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.2,
+          "form_str": "WLLWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.1,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Levante UD|Real Racing Club de Santander",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Levante UD",
+      "away": "Real Racing Club de Santander",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Levante%20UD.png",
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1480.0,
+        "elo_away": 1481.8,
+        "prob_home": 44.7,
+        "prob_draw": 25.1,
+        "prob_away": 30.2,
+        "pick_code": "1",
+        "pick_label": "Victoire Levante UD",
+        "confidence": 44.7,
+        "form_home": {
+          "points": 3,
+          "played": 4,
+          "avg_gf": 2.0,
+          "avg_ga": 3.0,
+          "form_str": "LWLL"
+        },
+        "form_away": {
+          "points": 6,
           "played": 5,
           "avg_gf": 1.8,
+          "avg_ga": 3.6,
+          "form_str": "WLWLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 5.2,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Udinese Calcio|ACF Fiorentina",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "Udinese Calcio",
+      "away": "ACF Fiorentina",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Udinese%20Calcio.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/ACF%20Fiorentina.png",
+      "prediction": {
+        "elo_home": 1480.6,
+        "elo_away": 1482.3,
+        "prob_home": 44.7,
+        "prob_draw": 25.1,
+        "prob_away": 30.2,
+        "pick_code": "1",
+        "pick_label": "Victoire Udinese Calcio",
+        "confidence": 44.7,
+        "form_home": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 2.2,
+          "form_str": "DWLLL"
+        },
+        "form_away": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.2,
+          "avg_ga": 2.4,
+          "form_str": "LLLWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Cagliari Calcio|AC Milan",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "Cagliari Calcio",
+      "away": "AC Milan",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Cagliari%20Calcio.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/AC%20Milan.png",
+      "prediction": {
+        "elo_home": 1534.3,
+        "elo_away": 1537.5,
+        "prob_home": 44.5,
+        "prob_draw": 25.2,
+        "prob_away": 30.3,
+        "pick_code": "1",
+        "pick_label": "Victoire Cagliari Calcio",
+        "confidence": 44.5,
+        "form_home": {
+          "points": 12,
+          "played": 5,
+          "avg_gf": 1.0,
           "avg_ga": 0.4,
-          "form_str": "WWDWW"
+          "form_str": "WLWWW"
+        },
+        "form_away": {
+          "points": 11,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 0.8,
+          "form_str": "WWDDW"
         },
         "head_to_head": {
           "played": 0,
@@ -1572,42 +852,42 @@
         },
         "over_under_pick": "Moins de 2.5 buts",
         "btts_pick": "Oui",
-        "avg_goals_expected": 2.5,
+        "avg_goals_expected": 2.1,
         "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|Hamburger SV|FC Bayern München",
-      "date": "2026-11-28",
-      "time": "15:30",
-      "league": "Allemagne - Bundesliga",
-      "round": "Matchday 11",
-      "home": "Hamburger SV",
-      "away": "FC Bayern München",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/Hamburger%20SV.png",
-      "away_logo": null,
+      "id": "2026-11-29|RC Celta de Vigo|Villarreal CF",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "RC Celta de Vigo",
+      "away": "Villarreal CF",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Celta%20de%20Vigo.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Villarreal%20CF.png",
       "prediction": {
-        "elo_home": 1479.7,
-        "elo_away": 1531.0,
-        "prob_home": 37.6,
-        "prob_draw": 28.7,
-        "prob_away": 33.7,
+        "elo_home": 1482.9,
+        "elo_away": 1493.1,
+        "prob_home": 43.5,
+        "prob_draw": 25.7,
+        "prob_away": 30.8,
         "pick_code": "1",
-        "pick_label": "Victoire Hamburger SV",
-        "confidence": 37.6,
+        "pick_label": "Victoire RC Celta de Vigo",
+        "confidence": 43.5,
         "form_home": {
-          "points": 3,
-          "played": 4,
-          "avg_gf": 0.5,
-          "avg_ga": 3.25,
-          "form_str": "LLLW"
+          "points": 5,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.2,
+          "form_str": "LLDDW"
         },
         "form_away": {
-          "points": 9,
-          "played": 3,
-          "avg_gf": 4.67,
-          "avg_ga": 0.67,
-          "form_str": "WWW"
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 1.6,
+          "form_str": "LLLWW"
         },
         "head_to_head": {
           "played": 0,
@@ -1616,42 +896,87 @@
           "away_wins": 0
         },
         "over_under_pick": "Plus de 2.5 buts",
-        "btts_pick": "Non",
-        "avg_goals_expected": 4.54,
-        "data_quality": "limitée"
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.1,
+        "data_quality": "solide"
       }
     },
     {
-      "id": "2026-11-28|1. FC Köln|SV 07 Elversberg",
-      "date": "2026-11-28",
-      "time": "15:30",
-      "league": "Allemagne - Bundesliga",
-      "round": "Matchday 11",
-      "home": "1. FC Köln",
-      "away": "SV 07 Elversberg",
-      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/1.FC%20K%C3%B6ln.png",
-      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/SV%2007%20Elversberg.png",
+      "id": "2026-11-29|RCD Espanyol de Barcelona|Getafe CF",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Getafe CF",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Getafe%20CF.png",
       "prediction": {
-        "elo_home": 1487.7,
-        "elo_away": 1546.3,
-        "prob_home": 36.6,
-        "prob_draw": 29.2,
-        "prob_away": 34.3,
+        "elo_home": 1475.3,
+        "elo_away": 1488.4,
+        "prob_home": 43.0,
+        "prob_draw": 25.9,
+        "prob_away": 31.0,
         "pick_code": "1",
-        "pick_label": "Victoire 1. FC Köln",
-        "confidence": 36.6,
+        "pick_label": "Victoire RCD Espanyol de Barcelona",
+        "confidence": 43.0,
         "form_home": {
           "points": 4,
-          "played": 4,
-          "avg_gf": 1.5,
-          "avg_ga": 2.25,
-          "form_str": "WLDL"
+          "played": 5,
+          "avg_gf": 1.2,
+          "avg_ga": 1.6,
+          "form_str": "LDWLL"
+        },
+        "form_away": {
+          "points": 5,
+          "played": 5,
+          "avg_gf": 0.6,
+          "avg_ga": 0.8,
+          "form_str": "LDDLW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.1,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Real Sociedad de Fútbol|Sevilla FC",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Sevilla FC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Real%20Sociedad.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Sevilla%20FC.png",
+      "prediction": {
+        "elo_home": 1504.7,
+        "elo_away": 1518.2,
+        "prob_home": 43.0,
+        "prob_draw": 26.0,
+        "prob_away": 31.1,
+        "pick_code": "1",
+        "pick_label": "Victoire Real Sociedad de Fútbol",
+        "confidence": 43.0,
+        "form_home": {
+          "points": 9,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 2.4,
+          "form_str": "LWWLW"
         },
         "form_away": {
           "points": 7,
           "played": 5,
-          "avg_gf": 2.0,
-          "avg_ga": 2.2,
+          "avg_gf": 1.0,
+          "avg_ga": 1.4,
           "form_str": "LDWWL"
         },
         "head_to_head": {
@@ -1662,7 +987,547 @@
         },
         "over_under_pick": "Plus de 2.5 buts",
         "btts_pick": "Oui",
-        "avg_goals_expected": 3.98,
+        "avg_goals_expected": 3.3,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Olympique Lyonnais|AS Monaco FC",
+      "date": "2026-11-29",
+      "time": "20:45",
+      "league": "France - Ligue 1",
+      "round": "Matchday 12",
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco FC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/Olympique%20Lyon.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/AS%20Monaco.png",
+      "prediction": {
+        "elo_home": 1527.2,
+        "elo_away": 1543.5,
+        "prob_home": 42.6,
+        "prob_draw": 26.2,
+        "prob_away": 31.3,
+        "pick_code": "1",
+        "pick_label": "Victoire Olympique Lyonnais",
+        "confidence": 42.6,
+        "form_home": {
+          "points": 10,
+          "played": 4,
+          "avg_gf": 2.5,
+          "avg_ga": 0.5,
+          "form_str": "WDWW"
+        },
+        "form_away": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 0.6,
+          "form_str": "WWWDW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.6,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|ADO Den Haag|FC Utrecht",
+      "date": "2026-11-29",
+      "time": "12:15",
+      "league": "Pays-Bas - Eredivisie",
+      "round": "Matchday 14",
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/ADO%20Den%20Haag.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/FC%20Utrecht.png",
+      "prediction": {
+        "elo_home": 1453.5,
+        "elo_away": 1476.2,
+        "prob_home": 41.6,
+        "prob_draw": 26.6,
+        "prob_away": 31.7,
+        "pick_code": "1",
+        "pick_label": "Victoire ADO Den Haag",
+        "confidence": 41.6,
+        "form_home": {
+          "points": 2,
+          "played": 5,
+          "avg_gf": 1.2,
+          "avg_ga": 2.2,
+          "form_str": "LDLLD"
+        },
+        "form_away": {
+          "points": 5,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 3.6,
+          "form_str": "DLDWL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 4.4,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Valencia CF|CA Osasuna",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Valencia CF",
+      "away": "CA Osasuna",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Valencia%20CF.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/CA%20Osasuna.png",
+      "prediction": {
+        "elo_home": 1461.7,
+        "elo_away": 1488.5,
+        "prob_home": 41.1,
+        "prob_draw": 26.9,
+        "prob_away": 32.0,
+        "pick_code": "1",
+        "pick_label": "Victoire Valencia CF",
+        "confidence": 41.1,
+        "form_home": {
+          "points": 3,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 2.4,
+          "form_str": "LLLWL"
+        },
+        "form_away": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 2.4,
+          "form_str": "WLLLD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 3.2,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|TSG 1899 Hoffenheim|FC Augsburg",
+      "date": "2026-11-29",
+      "time": "17:30",
+      "league": "Allemagne - Bundesliga",
+      "round": "Matchday 11",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "FC Augsburg",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/TSG%201899%20Hoffenheim.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Germany%20-%20Bundesliga/FC%20Augsburg.png",
+      "prediction": {
+        "elo_home": 1480.7,
+        "elo_away": 1511.1,
+        "prob_home": 40.5,
+        "prob_draw": 27.2,
+        "prob_away": 32.3,
+        "pick_code": "1",
+        "pick_label": "Victoire TSG 1899 Hoffenheim",
+        "confidence": 40.5,
+        "form_home": {
+          "points": 3,
+          "played": 4,
+          "avg_gf": 1.75,
+          "avg_ga": 2.5,
+          "form_str": "LLWL"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 4,
+          "avg_gf": 2.75,
+          "avg_ga": 1.5,
+          "form_str": "WWDL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 4.25,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Toulouse FC|Stade Rennais FC 1901",
+      "date": "2026-11-29",
+      "time": "17:15",
+      "league": "France - Ligue 1",
+      "round": "Matchday 12",
+      "home": "Toulouse FC",
+      "away": "Stade Rennais FC 1901",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/FC%20Toulouse.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/France%20-%20Ligue%201/Stade%20Rennais%20FC.png",
+      "prediction": {
+        "elo_home": 1488.6,
+        "elo_away": 1518.9,
+        "prob_home": 40.5,
+        "prob_draw": 27.2,
+        "prob_away": 32.3,
+        "pick_code": "1",
+        "pick_label": "Victoire Toulouse FC",
+        "confidence": 40.5,
+        "form_home": {
+          "points": 5,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.8,
+          "form_str": "LDLDW"
+        },
+        "form_away": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.8,
+          "form_str": "DWWWL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.3,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|AS Roma|AC Monza",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "AS Roma",
+      "away": "AC Monza",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/AS%20Roma.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/AC%20Monza.png",
+      "prediction": {
+        "elo_home": 1540.6,
+        "elo_away": 1573.5,
+        "prob_home": 40.2,
+        "prob_draw": 27.4,
+        "prob_away": 32.5,
+        "pick_code": "1",
+        "pick_label": "Victoire AS Roma",
+        "confidence": 40.2,
+        "form_home": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 2.8,
+          "avg_ga": 0.6,
+          "form_str": "WWWWD"
+        },
+        "form_away": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 2.4,
+          "form_str": "LLDLW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|PEC Zwolle|AZ",
+      "date": "2026-11-29",
+      "time": "16:45",
+      "league": "Pays-Bas - Eredivisie",
+      "round": "Matchday 14",
+      "home": "PEC Zwolle",
+      "away": "AZ",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/PEC%20Zwolle.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Austria%20-%20Bundesliga/Grazer%20AK%201902.png",
+      "prediction": {
+        "elo_home": 1462.3,
+        "elo_away": 1556.4,
+        "prob_home": 33.4,
+        "prob_draw": 28.3,
+        "prob_away": 38.3,
+        "pick_code": "2",
+        "pick_label": "Victoire AZ",
+        "confidence": 38.3,
+        "form_home": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 3.0,
+          "form_str": "WLDLL"
+        },
+        "form_away": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 2.4,
+          "avg_ga": 1.0,
+          "form_str": "WWWDW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|NEC|FC Twente '65",
+      "date": "2026-11-29",
+      "time": "20:00",
+      "league": "Pays-Bas - Eredivisie",
+      "round": "Matchday 14",
+      "home": "NEC",
+      "away": "FC Twente '65",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Jablonec.png",
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1486.9,
+        "elo_away": 1538.3,
+        "prob_home": 37.6,
+        "prob_draw": 28.7,
+        "prob_away": 33.8,
+        "pick_code": "1",
+        "pick_label": "Victoire NEC",
+        "confidence": 37.6,
+        "form_home": {
+          "points": 5,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 2.0,
+          "form_str": "WLDLD"
+        },
+        "form_away": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 2.4,
+          "avg_ga": 1.0,
+          "form_str": "WDWWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.4,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Málaga CF|Athletic Club",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Málaga CF",
+      "away": "Athletic Club",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/M%C3%A1laga%20CF.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Athletic%20Bilbao.png",
+      "prediction": {
+        "elo_home": 1445.8,
+        "elo_away": 1498.9,
+        "prob_home": 37.3,
+        "prob_draw": 28.8,
+        "prob_away": 33.9,
+        "pick_code": "1",
+        "pick_label": "Victoire Málaga CF",
+        "confidence": 37.3,
+        "form_home": {
+          "points": 2,
+          "played": 5,
+          "avg_gf": 0.6,
+          "avg_ga": 2.0,
+          "form_str": "DLDLL"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.2,
+          "form_str": "LLWWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.6,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|RC Deportivo La Coruña|FC Barcelona",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "RC Deportivo La Coruña",
+      "away": "FC Barcelona",
+      "home_logo": null,
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png",
+      "prediction": {
+        "elo_home": 1507.2,
+        "elo_away": 1572.2,
+        "prob_home": 35.7,
+        "prob_draw": 29.6,
+        "prob_away": 34.7,
+        "pick_code": "1",
+        "pick_label": "Victoire RC Deportivo La Coruña",
+        "confidence": 35.7,
+        "form_home": {
+          "points": 8,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.2,
+          "form_str": "WWDLD"
+        },
+        "form_away": {
+          "points": 15,
+          "played": 5,
+          "avg_gf": 4.8,
+          "avg_ga": 1.4,
+          "form_str": "WWWWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 4.5,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Torino FC|SS Lazio",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Italie - Serie A",
+      "round": "Matchday 13",
+      "home": "Torino FC",
+      "away": "SS Lazio",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/Torino%20FC.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Italy%20-%20Serie%20A/SS%20Lazio.png",
+      "prediction": {
+        "elo_home": 1481.3,
+        "elo_away": 1546.0,
+        "prob_home": 35.7,
+        "prob_draw": 29.6,
+        "prob_away": 34.7,
+        "pick_code": "1",
+        "pick_label": "Victoire Torino FC",
+        "confidence": 35.7,
+        "form_home": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 1.6,
+          "form_str": "LLWLD"
+        },
+        "form_away": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 0.6,
+          "form_str": "WWWDW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.4,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-11-29|Elche CF|Club Atlético de Madrid",
+      "date": "2026-11-29",
+      "time": "--:--",
+      "league": "Espagne - La Liga",
+      "round": "Matchday 14",
+      "home": "Elche CF",
+      "away": "Club Atlético de Madrid",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Elche%20CF.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Spain%20-%20LaLiga/Atl%C3%A9tico%20de%20Madrid.png",
+      "prediction": {
+        "elo_home": 1473.2,
+        "elo_away": 1540.1,
+        "prob_home": 35.4,
+        "prob_draw": 29.8,
+        "prob_away": 34.8,
+        "pick_code": "1",
+        "pick_label": "Victoire Elche CF",
+        "confidence": 35.4,
+        "form_home": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 2.2,
+          "form_str": "LLDLW"
+        },
+        "form_away": {
+          "points": 12,
+          "played": 5,
+          "avg_gf": 2.4,
+          "avg_ga": 1.0,
+          "form_str": "WLWWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.8,
         "data_quality": "solide"
       }
     }
