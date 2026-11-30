@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "2026-11-30|Casa Pia AC|Sporting Clube de Braga",
+      "date": "2026-11-30",
+      "league": "Portugal - Primeira Liga",
+      "home": "Casa Pia AC",
+      "away": "Sporting Clube de Braga",
+      "pick_label": "Victoire Casa Pia AC",
+      "pick_code": "1",
+      "confidence": 36.4,
+      "status": "en_attente",
+      "actual_score": null,
+      "correct": null
+    },
+    {
+      "id": "2026-11-30|Sport Lisboa e Benfica|FC Famalicão",
+      "date": "2026-11-30",
+      "league": "Portugal - Primeira Liga",
+      "home": "Sport Lisboa e Benfica",
+      "away": "FC Famalicão",
+      "pick_label": "Victoire Sport Lisboa e Benfica",
+      "pick_code": "1",
+      "confidence": 51.8,
+      "status": "en_attente",
+      "actual_score": null,
+      "correct": null
+    },
+    {
       "id": "2026-11-29|Swansea City AFC|Cardiff City FC",
       "date": "2026-11-29",
       "league": "Angleterre - Championship",
