@@ -1,4 +1,50 @@
 {
-  "date": "2026-12-10",
-  "matches": []
+  "date": "2026-12-11",
+  "matches": [
+    {
+      "id": "2026-12-11|Bolton Wanderers FC|Wrexham AFC",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 21",
+      "home": "Bolton Wanderers FC",
+      "away": "Wrexham AFC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1488.4,
+        "elo_away": 1499.7,
+        "prob_home": 43.3,
+        "prob_draw": 25.8,
+        "prob_away": 30.9,
+        "pick_code": "1",
+        "pick_label": "Victoire Bolton Wanderers FC",
+        "confidence": 43.3,
+        "form_home": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 2.6,
+          "form_str": "LLLWW"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 2.0,
+          "form_str": "LWDLW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.9,
+        "data_quality": "solide"
+      }
+    }
+  ]
 }
