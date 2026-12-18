@@ -1,4 +1,95 @@
 {
-  "date": "2026-12-17",
-  "matches": []
+  "date": "2026-12-18",
+  "matches": [
+    {
+      "id": "2026-12-18|West Bromwich Albion FC|Sheffield United FC",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 22",
+      "home": "West Bromwich Albion FC",
+      "away": "Sheffield United FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1519.5,
+        "elo_away": 1487.9,
+        "prob_home": 49.6,
+        "prob_draw": 22.7,
+        "prob_away": 27.6,
+        "pick_code": "1",
+        "pick_label": "Victoire West Bromwich Albion FC",
+        "confidence": 49.6,
+        "form_home": {
+          "points": 8,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 0.6,
+          "form_str": "DWWDL"
+        },
+        "form_away": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.8,
+          "form_str": "WLWLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.3,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-18|Telstar 1963|Willem II Tilburg",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "league": "Pays-Bas - Eredivisie",
+      "round": "Matchday 17",
+      "home": "Telstar 1963",
+      "away": "Willem II Tilburg",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/SC%20Telstar.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Netherlands%20-%20Eredivisie/Willem%20II%20Tilburg.png",
+      "prediction": {
+        "elo_home": 1468.7,
+        "elo_away": 1449.9,
+        "prob_home": 47.7,
+        "prob_draw": 23.7,
+        "prob_away": 28.6,
+        "pick_code": "1",
+        "pick_label": "Victoire Telstar 1963",
+        "confidence": 47.7,
+        "form_home": {
+          "points": 1,
+          "played": 5,
+          "avg_gf": 0.6,
+          "avg_ga": 2.2,
+          "form_str": "LLDLL"
+        },
+        "form_away": {
+          "points": 2,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 2.4,
+          "form_str": "DLDLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 3.0,
+        "data_quality": "solide"
+      }
+    }
+  ]
 }
