@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T12:57:23.342595+00:00",
-  "target_date": "2026-12-25",
+  "generated_at": "2026-12-26T12:18:37.678303+00:00",
+  "target_date": "2026-12-26",
   "total_matches_scanned": 5770,
-  "matches_today": 0,
+  "matches_today": 19,
   "teams_rated": 344,
   "sources": [
     "https://github.com/openfootball/football.json",
