@@ -1,4 +1,680 @@
 {
-  "date": "2026-12-28",
-  "matches": []
+  "date": "2026-12-29",
+  "matches": [
+    {
+      "id": "2026-12-29|West Bromwich Albion FC|Preston North End FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "West Bromwich Albion FC",
+      "away": "Preston North End FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1519.5,
+        "elo_away": 1452.3,
+        "prob_home": 54.9,
+        "prob_draw": 20.2,
+        "prob_away": 24.9,
+        "pick_code": "1",
+        "pick_label": "Victoire West Bromwich Albion FC",
+        "confidence": 54.9,
+        "form_home": {
+          "points": 8,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 0.6,
+          "form_str": "DWWDL"
+        },
+        "form_away": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.2,
+          "avg_ga": 1.8,
+          "form_str": "LWLLD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.2,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Middlesbrough FC|Bolton Wanderers FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Middlesbrough FC",
+      "away": "Bolton Wanderers FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1530.9,
+        "elo_away": 1488.4,
+        "prob_home": 51.2,
+        "prob_draw": 22.0,
+        "prob_away": 26.8,
+        "pick_code": "1",
+        "pick_label": "Victoire Middlesbrough FC",
+        "confidence": 51.2,
+        "form_home": {
+          "points": 9,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 1.6,
+          "form_str": "DWWDD"
+        },
+        "form_away": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 2.6,
+          "form_str": "LLLWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 4.0,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Birmingham City FC|Cardiff City FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Birmingham City FC",
+      "away": "Cardiff City FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1507.8,
+        "elo_away": 1479.8,
+        "prob_home": 49.1,
+        "prob_draw": 23.0,
+        "prob_away": 27.9,
+        "pick_code": "1",
+        "pick_label": "Victoire Birmingham City FC",
+        "confidence": 49.1,
+        "form_home": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.6,
+          "form_str": "DDLWD"
+        },
+        "form_away": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 1.4,
+          "form_str": "LLDLW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.8,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Swansea City AFC|Queens Park Rangers FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Swansea City AFC",
+      "away": "Queens Park Rangers FC",
+      "home_logo": null,
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Rangers%20FC.png",
+      "prediction": {
+        "elo_home": 1544.4,
+        "elo_away": 1518.5,
+        "prob_home": 48.8,
+        "prob_draw": 23.2,
+        "prob_away": 28.1,
+        "pick_code": "1",
+        "pick_label": "Victoire Swansea City AFC",
+        "confidence": 48.8,
+        "form_home": {
+          "points": 12,
+          "played": 5,
+          "avg_gf": 2.2,
+          "avg_ga": 1.0,
+          "form_str": "WWLWW"
+        },
+        "form_away": {
+          "points": 8,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.2,
+          "form_str": "WWLDD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.9,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Millwall FC|Portsmouth FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Millwall FC",
+      "away": "Portsmouth FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1498.5,
+        "elo_away": 1484.3,
+        "prob_home": 47.0,
+        "prob_draw": 24.0,
+        "prob_away": 29.0,
+        "pick_code": "1",
+        "pick_label": "Victoire Millwall FC",
+        "confidence": 47.0,
+        "form_home": {
+          "points": 5,
+          "played": 5,
+          "avg_gf": 1.8,
+          "avg_ga": 2.0,
+          "form_str": "LWLDD"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.4,
+          "form_str": "WLLWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.4,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Wrexham AFC|Blackburn Rovers FC",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Wrexham AFC",
+      "away": "Blackburn Rovers FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1499.7,
+        "elo_away": 1487.1,
+        "prob_home": 46.8,
+        "prob_draw": 24.1,
+        "prob_away": 29.1,
+        "pick_code": "1",
+        "pick_label": "Victoire Wrexham AFC",
+        "confidence": 46.8,
+        "form_home": {
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 2.0,
+          "form_str": "LWDLW"
+        },
+        "form_away": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 1.6,
+          "avg_ga": 1.8,
+          "form_str": "LLLWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.4,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Bristol City FC|Stoke City FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Bristol City FC",
+      "away": "Stoke City FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1509.1,
+        "elo_away": 1513.9,
+        "prob_home": 44.2,
+        "prob_draw": 25.3,
+        "prob_away": 30.4,
+        "pick_code": "1",
+        "pick_label": "Victoire Bristol City FC",
+        "confidence": 44.2,
+        "form_home": {
+          "points": 9,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.4,
+          "form_str": "WWLLW"
+        },
+        "form_away": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 0.6,
+          "form_str": "WWDWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Hull City AFC|Leeds United FC",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "league": "Angleterre - Premier League",
+      "round": "Matchday 18",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Hull%20City.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Leeds%20United.png",
+      "prediction": {
+        "elo_home": 1513.8,
+        "elo_away": 1521.4,
+        "prob_home": 43.8,
+        "prob_draw": 25.5,
+        "prob_away": 30.6,
+        "pick_code": "1",
+        "pick_label": "Victoire Hull City AFC",
+        "confidence": 43.8,
+        "form_home": {
+          "points": 7,
+          "played": 4,
+          "avg_gf": 1.5,
+          "avg_ga": 1.0,
+          "form_str": "WWDL"
+        },
+        "form_away": {
+          "points": 8,
+          "played": 4,
+          "avg_gf": 1.75,
+          "avg_ga": 0.75,
+          "form_str": "WDDW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.5,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Southampton FC|West Ham United FC",
+      "date": "2026-12-29",
+      "time": "20:15",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Southampton FC",
+      "away": "West Ham United FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1521.3,
+        "elo_away": 1531.6,
+        "prob_home": 43.4,
+        "prob_draw": 25.7,
+        "prob_away": 30.8,
+        "pick_code": "1",
+        "pick_label": "Victoire Southampton FC",
+        "confidence": 43.4,
+        "form_home": {
+          "points": 8,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 1.2,
+          "form_str": "DDWWL"
+        },
+        "form_away": {
+          "points": 13,
+          "played": 5,
+          "avg_gf": 3.6,
+          "avg_ga": 1.2,
+          "form_str": "WWWWD"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 4.0,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Derby County FC|Sheffield United FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Derby County FC",
+      "away": "Sheffield United FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1459.9,
+        "elo_away": 1487.9,
+        "prob_home": 40.9,
+        "prob_draw": 27.0,
+        "prob_away": 32.1,
+        "pick_code": "1",
+        "pick_label": "Victoire Derby County FC",
+        "confidence": 40.9,
+        "form_home": {
+          "points": 4,
+          "played": 5,
+          "avg_gf": 0.8,
+          "avg_ga": 1.4,
+          "form_str": "WLLLD"
+        },
+        "form_away": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 1.4,
+          "avg_ga": 1.8,
+          "form_str": "WLWLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.7,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Norwich City FC|Charlton Athletic FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Norwich City FC",
+      "away": "Charlton Athletic FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1480.0,
+        "elo_away": 1510.2,
+        "prob_home": 40.6,
+        "prob_draw": 27.2,
+        "prob_away": 32.3,
+        "pick_code": "1",
+        "pick_label": "Victoire Norwich City FC",
+        "confidence": 40.6,
+        "form_home": {
+          "points": 6,
+          "played": 5,
+          "avg_gf": 2.2,
+          "avg_ga": 2.2,
+          "form_str": "LWWLL"
+        },
+        "form_away": {
+          "points": 7,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 1.8,
+          "form_str": "WWDLL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 3.6,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Everton FC|Manchester City FC",
+      "date": "2026-12-29",
+      "time": "20:15",
+      "league": "Angleterre - Premier League",
+      "round": "Matchday 18",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Everton%20FC.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Manchester%20City.png",
+      "prediction": {
+        "elo_home": 1516.5,
+        "elo_away": 1548.7,
+        "prob_home": 40.3,
+        "prob_draw": 27.3,
+        "prob_away": 32.4,
+        "pick_code": "1",
+        "pick_label": "Victoire Everton FC",
+        "confidence": 40.3,
+        "form_home": {
+          "points": 8,
+          "played": 4,
+          "avg_gf": 1.5,
+          "avg_ga": 0.75,
+          "form_str": "WDDW"
+        },
+        "form_away": {
+          "points": 15,
+          "played": 5,
+          "avg_gf": 2.6,
+          "avg_ga": 1.0,
+          "form_str": "WWWWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.92,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Burnley FC|Lincoln City FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Burnley FC",
+      "away": "Lincoln City FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1460.5,
+        "elo_away": 1503.5,
+        "prob_home": 38.8,
+        "prob_draw": 28.1,
+        "prob_away": 33.2,
+        "pick_code": "1",
+        "pick_label": "Victoire Burnley FC",
+        "confidence": 38.8,
+        "form_home": {
+          "points": 3,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 1.6,
+          "form_str": "DLDLD"
+        },
+        "form_away": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 1.0,
+          "avg_ga": 0.6,
+          "form_str": "WDWWL"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Moins de 2.5 buts",
+        "btts_pick": "Oui",
+        "avg_goals_expected": 2.1,
+        "data_quality": "solide"
+      }
+    },
+    {
+      "id": "2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "league": "Angleterre - Premier League",
+      "round": "Matchday 18",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "home_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png",
+      "away_logo": "https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png",
+      "prediction": {
+        "elo_home": 1464.6,
+        "elo_away": 1520.4,
+        "prob_home": 37.0,
+        "prob_draw": 29.0,
+        "prob_away": 34.1,
+        "pick_code": "1",
+        "pick_label": "Victoire Tottenham Hotspur FC",
+        "confidence": 37.0,
+        "form_home": {
+          "points": 0,
+          "played": 3,
+          "avg_gf": 0.67,
+          "avg_ga": 2.67,
+          "form_str": "LLL"
+        },
+        "form_away": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 3.2,
+          "avg_ga": 1.0,
+          "form_str": "WLDWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 3.77,
+        "data_quality": "limitée"
+      }
+    },
+    {
+      "id": "2026-12-29|Watford FC|Wolverhampton Wanderers FC",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "league": "Angleterre - Championship",
+      "round": "Matchday 24",
+      "home": "Watford FC",
+      "away": "Wolverhampton Wanderers FC",
+      "home_logo": null,
+      "away_logo": null,
+      "prediction": {
+        "elo_home": 1477.5,
+        "elo_away": 1533.3,
+        "prob_home": 37.0,
+        "prob_draw": 29.0,
+        "prob_away": 34.1,
+        "pick_code": "1",
+        "pick_label": "Victoire Watford FC",
+        "confidence": 37.0,
+        "form_home": {
+          "points": 3,
+          "played": 5,
+          "avg_gf": 0.6,
+          "avg_ga": 1.4,
+          "form_str": "LLWLL"
+        },
+        "form_away": {
+          "points": 10,
+          "played": 5,
+          "avg_gf": 2.0,
+          "avg_ga": 1.4,
+          "form_str": "WLDWW"
+        },
+        "head_to_head": {
+          "played": 0,
+          "home_wins": 0,
+          "draws": 0,
+          "away_wins": 0
+        },
+        "over_under_pick": "Plus de 2.5 buts",
+        "btts_pick": "Non",
+        "avg_goals_expected": 2.7,
+        "data_quality": "solide"
+      }
+    }
+  ]
 }
