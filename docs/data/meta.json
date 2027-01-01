@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T13:48:06.336993+00:00",
-  "target_date": "2026-12-31",
-  "total_matches_scanned": 5770,
-  "matches_today": 0,
-  "teams_rated": 344,
+  "generated_at": "2027-01-01T14:23:59.623193+00:00",
+  "target_date": "2027-01-01",
+  "total_matches_scanned": 5666,
+  "matches_today": 13,
+  "teams_rated": 296,
   "sources": [
     "https://github.com/openfootball/football.json",
     "https://github.com/openfootball/worldcup.json",
